@@ -1,0 +1,510 @@
+{
+  "hero": {
+    "label": "Now at Axio 360 Ventures",
+    "heading": "I’m Jayashan, an AI Engineer Intern.",
+    "text": "I study Artificial Intelligence at SLIIT in Sri Lanka. I work with machine learning, deep learning, generative AI and software engineering.",
+    "buttons": [
+      "See my projects",
+      "Email me"
+    ],
+    "photo": "assets/hero.png"
+  },
+  "nav": {
+    "name": "Jayashan",
+    "links": [
+      "Projects",
+      "Experience",
+      "Tools",
+      "Writing"
+    ],
+    "button": "View CV",
+    "cvUrl": "https://drive.google.com/file/d/1ip-q2pTCLC_TaEAd83SjLOFeFTao0m34/view?usp=sharing"
+  },
+  "toolStrip": [
+    {
+      "name": "PyTorch",
+      "logo": "assets/tool-logos/pytorch.svg"
+    },
+    {
+      "name": "Scikit-learn",
+      "logo": "assets/tool-logos/scikit-learn.svg"
+    },
+    {
+      "name": "YOLO",
+      "logo": "assets/tool-logos/yolo.svg"
+    },
+    {
+      "name": "LangGraph",
+      "logo": "assets/tool-logos/langgraph.svg"
+    },
+    {
+      "name": "FastAPI",
+      "logo": "assets/tool-logos/fastapi.svg"
+    },
+    {
+      "name": "Spring Boot",
+      "logo": "assets/tool-logos/spring-boot.svg"
+    },
+    {
+      "name": "React",
+      "logo": "assets/tool-logos/react.svg"
+    },
+    {
+      "name": "PostgreSQL",
+      "logo": "assets/tool-logos/postgresql.svg"
+    }
+  ],
+  "whatIDo": {
+    "heading": "What I do",
+    "items": [
+      {
+        "title": "Machine learning",
+        "text": "Price prediction, forecasting and comparing models.",
+        "picture": "assets/what-i-do/machine-learning.svg"
+      },
+      {
+        "title": "Deep learning",
+        "text": "Object detection, disease detection and reading text from photos.",
+        "picture": "assets/what-i-do/deep-learning.svg"
+      },
+      {
+        "title": "Generative AI",
+        "text": "Chat assistants, AI agents and answers from documents.",
+        "picture": "assets/what-i-do/generative-ai.svg"
+      },
+      {
+        "title": "Software engineering",
+        "text": "APIs, web apps and databases that put models to work.",
+        "picture": "assets/what-i-do/software-engineering.svg"
+      }
+    ]
+  },
+  "projects": {
+    "heading": "Some of my projects",
+    "cards": [
+      {
+        "order": 1,
+        "name": "WikiMind",
+        "field": "Generative AI",
+        "headline": "Loose documents become a wiki that answers questions",
+        "facts": [
+          {
+            "title": "Linked pages",
+            "text": "Browse every topic as a graph"
+          },
+          {
+            "title": "With sources",
+            "text": "Each answer links to its page"
+          }
+        ],
+        "tools": "LangGraph, LlamaParse, Pinecone, React",
+        "picture": "assets/projects/wiki.png",
+        "cardColour": "#e6f1ff",
+        "glowColour": "#9cc6ff"
+      },
+      {
+        "order": 2,
+        "name": "KIKO",
+        "field": "Generative AI",
+        "headline": "Shop on Kapruka.com by chatting",
+        "facts": [
+          {
+            "title": "3 agents",
+            "text": "Search, checkout and order tracking"
+          },
+          {
+            "title": "3 languages",
+            "text": "English, Sinhala and Tamil"
+          }
+        ],
+        "tools": "LangGraph, MCP, FastAPI, Next.js",
+        "picture": "assets/projects/kiko.png",
+        "cardColour": "#eee9ff",
+        "glowColour": "#bcaaf6"
+      },
+      {
+        "order": 3,
+        "name": "TeaPlanter",
+        "field": "Deep learning and ML, in progress",
+        "headline": "Runs a tea estate and spots leaf disease from a photo",
+        "facts": [
+          {
+            "title": "YOLOv8",
+            "text": "Names the leaf disease"
+          },
+          {
+            "title": "XGBoost",
+            "text": "Forecasts prices"
+          }
+        ],
+        "tools": "YOLOv8, XGBoost, Spring Boot, React",
+        "picture": "assets/projects/tea.png",
+        "cardColour": "#e4fbd6",
+        "glowColour": "#abe981"
+      },
+      {
+        "order": 4,
+        "name": "FuelAlert",
+        "field": "Software engineering",
+        "headline": "A live map of which stations have fuel",
+        "facts": [
+          {
+            "title": "Live",
+            "text": "Updated by the community"
+          },
+          {
+            "title": "3 languages",
+            "text": "English, Sinhala and Tamil"
+          }
+        ],
+        "tools": "React, TypeScript, Express, PostgreSQL",
+        "picture": "assets/projects/fuel.png",
+        "cardColour": "#fff3dc",
+        "glowColour": "#f7d283"
+      },
+      {
+        "order": 5,
+        "name": "Multi-agent RAG",
+        "field": "Generative AI",
+        "headline": "Answers questions from your PDFs",
+        "facts": [
+          {
+            "title": "Plans first",
+            "text": "Breaks a question into searches"
+          },
+          {
+            "title": "From the PDF",
+            "text": "Answers only from what it finds"
+          }
+        ],
+        "tools": "LangGraph, LangChain, Pinecone, FastAPI",
+        "picture": null,
+        "cardColour": "#dcf7ef",
+        "glowColour": "#8adfc5"
+      },
+      {
+        "order": 6,
+        "name": "Workio",
+        "field": "Generative AI, web and mobile",
+        "headline": "Find and book a home technician by chatting",
+        "facts": [
+          {
+            "title": "Worker matching",
+            "text": "Finds the right person for the job"
+          },
+          {
+            "title": "Web and mobile",
+            "text": "One system for both"
+          }
+        ],
+        "tools": "LangGraph, MCP, Flutter, ASP.NET Core. University team project.",
+        "picture": "assets/projects/workio.png",
+        "cardColour": "#fde6f0",
+        "glowColour": "#f5a9cb"
+      },
+      {
+        "order": 7,
+        "name": "Ames Housing",
+        "field": "Machine learning",
+        "headline": "Predicts house prices and shows what drives them",
+        "facts": [
+          {
+            "title": "R² 0.907",
+            "text": "Best score, with XGBoost"
+          },
+          {
+            "title": "5 models",
+            "text": "Compared with 5-fold validation"
+          }
+        ],
+        "tools": "Scikit-learn, XGBoost, CatBoost, FastAPI. University team project.",
+        "picture": "assets/projects/ames.png",
+        "cardColour": "#e6f1ff",
+        "glowColour": "#9cc6ff"
+      },
+      {
+        "order": 8,
+        "name": "WeatherLK",
+        "field": "Machine learning",
+        "headline": "Weather forecasts for cities in Sri Lanka",
+        "facts": [
+          {
+            "title": "Since 2010",
+            "text": "Trained on past weather data"
+          },
+          {
+            "title": "Random Forest",
+            "text": "Temperature, rain and wind"
+          }
+        ],
+        "tools": "Random Forest, FastAPI, React, Google Colab",
+        "picture": "assets/projects/weather.png",
+        "cardColour": "#eee9ff",
+        "glowColour": "#bcaaf6"
+      },
+      {
+        "order": 9,
+        "name": "PlateX",
+        "field": "Deep learning",
+        "headline": "Reads Sri Lankan number plates from a photo",
+        "facts": [
+          {
+            "title": "YOLOv12 + OCR",
+            "text": "Finds the plate, then reads the text"
+          },
+          {
+            "title": "3 details",
+            "text": "Province, vehicle category and fuel type"
+          }
+        ],
+        "tools": "YOLOv12, PaddleOCR, OpenCV, Flask",
+        "picture": "assets/projects/plate.png",
+        "cardColour": "#e4fbd6",
+        "glowColour": "#abe981"
+      },
+      {
+        "order": 10,
+        "name": "RailLink",
+        "field": "Software engineering",
+        "headline": "Train schedules, booking and e-tickets in one system",
+        "facts": [
+          {
+            "title": "Chatbot",
+            "text": "AI help for passengers"
+          },
+          {
+            "title": "n8n",
+            "text": "Sends e-tickets automatically"
+          }
+        ],
+        "tools": "Java, Spring Boot, MySQL, n8n",
+        "picture": "assets/projects/rail.png",
+        "cardColour": "#fff3dc",
+        "glowColour": "#f7d283"
+      }
+    ],
+    "shortList": [
+      {
+        "name": "BookLink",
+        "text": "Community book exchange app",
+        "tools": "React Native, Express"
+      },
+      {
+        "name": "InkSpire",
+        "text": "Online bookstore in Java",
+        "tools": "Jakarta EE"
+      },
+      {
+        "name": "Room comfort control",
+        "text": "Controls temperature and light with sensors",
+        "tools": "IoT, ESP8266"
+      }
+    ]
+  },
+  "experience": {
+    "heading": "Experience",
+    "items": [
+      {
+        "dates": "Dec 2026 to now",
+        "role": "AI Engineer Intern",
+        "company": "Axio 360 Ventures",
+        "companyColour": "#1557e6",
+        "cardColour": "#e6f0ff",
+        "glowColour": "#9cc6ff",
+        "shortText": "Working on the new AI layer of the company’s product, remotely.",
+        "hoverDetails": [
+          "Building the new AI layer of the company’s product",
+          "Working remotely with a team based in Sri Lanka"
+        ],
+        "hoverTags": [
+          "AI engineering",
+          "Remote"
+        ]
+      },
+      {
+        "dates": "Aug to Nov 2026",
+        "role": "AI and Automation Intern",
+        "company": "Cherry Global AI",
+        "companyColour": "#d01f4b",
+        "cardColour": "#ffe9ee",
+        "glowColour": "#ffb0c2",
+        "shortText": "Built AI apps with LLMs, RAG and automation, and measured accuracy, speed and token use.",
+        "hoverDetails": [
+          "Built AI apps with agentic workflows and automation",
+          "Connected LLMs, RAG, semantic search and external APIs",
+          "Developed, tested and deployed AI and MCP tools, locally and in the cloud",
+          "Tested accuracy, response time and token use, then improved them",
+          "Researched knowledge systems inspired by LLM Wiki"
+        ],
+        "hoverTags": [
+          "LLMs",
+          "RAG",
+          "MCP",
+          "Automation"
+        ]
+      },
+      {
+        "dates": "2024 to now",
+        "role": "BSc (Hons) IT, Artificial Intelligence",
+        "company": "SLIIT, Malabe",
+        "companyColour": "#c25700",
+        "cardColour": "#fff2dd",
+        "glowColour": "#f9cf8b",
+        "shortText": "Undergraduate degree.",
+        "hoverDetails": [
+          "Specialising in Artificial Intelligence",
+          "Programming, data structures and software engineering",
+          "Team projects in machine learning and full-stack development"
+        ],
+        "hoverTags": [
+          "Machine learning",
+          "Software engineering"
+        ]
+      },
+      {
+        "dates": "2025 to now",
+        "role": "Lead Creative Designer, part-time",
+        "company": "Glanz Digital",
+        "companyColour": "#6a3fd8",
+        "cardColour": "#f0eaff",
+        "glowColour": "#c3b1f8",
+        "shortText": "Earlier: PIXEL 104, 2017 to 2022.",
+        "hoverDetails": [
+          "Leads visual design, remotely",
+          "Earlier: founded and ran PIXEL 104, 2017 to 2022"
+        ],
+        "hoverTags": [
+          "Brand design"
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "heading": "What I work with",
+    "groups": [
+      {
+        "name": "Machine learning",
+        "tools": [
+          "Scikit-learn",
+          "XGBoost",
+          "CatBoost",
+          "LightGBM",
+          "Pandas",
+          "NumPy"
+        ],
+        "icon": "assets/icons/route.svg"
+      },
+      {
+        "name": "Deep learning",
+        "tools": [
+          "PyTorch",
+          "TensorFlow",
+          "YOLO",
+          "OpenCV",
+          "PaddleOCR"
+        ],
+        "icon": "assets/icons/brain.svg"
+      },
+      {
+        "name": "Generative AI",
+        "tools": [
+          "LangGraph",
+          "LangChain",
+          "MCP",
+          "OpenAI API",
+          "Pinecone"
+        ],
+        "icon": "assets/icons/message-square.svg"
+      },
+      {
+        "name": "Software",
+        "tools": [
+          "FastAPI",
+          "Spring Boot",
+          "Flask",
+          "React",
+          "Tailwind CSS"
+        ],
+        "icon": "assets/icons/server.svg"
+      },
+      {
+        "name": "Data and tools",
+        "tools": [
+          "PostgreSQL",
+          "MySQL",
+          "MongoDB",
+          "Docker",
+          "Git",
+          "n8n"
+        ],
+        "icon": "assets/icons/database.svg"
+      },
+      {
+        "name": "Languages",
+        "tools": [
+          "Python",
+          "Java",
+          "TypeScript",
+          "JavaScript",
+          "C++",
+          "SQL"
+        ],
+        "icon": "assets/icons/code.svg"
+      }
+    ]
+  },
+  "writing": [
+    {
+      "title": "Building KIKO: Rethinking Online Shopping with AI Conversations",
+      "url": "https://medium.com/@jayashanmanodya/building-kiko-rethinking-online-shopping-with-ai-conversations-2a54e6c6f7e5"
+    },
+    {
+      "title": "WikiMind: Building an AI Knowledge Platform Inspired by Wiki LLM",
+      "url": "https://medium.com/@jayashanmanodya/wikimind-building-an-ai-knowledge-platform-inspired-by-wiki-llm-cb58d3470f2a"
+    },
+    {
+      "title": "REST APIs",
+      "url": "https://medium.com/@jayashanmanodya/rest-apis-5965e5e1230a"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "AI Engineer Bootcamp",
+      "from": "STEM Link",
+      "year": "2026",
+      "url": "https://credsverse.com/credentials/5bfb6f55-c57c-48f9-ad89-e9ffa384e6b1"
+    },
+    {
+      "title": "AI/ML Engineer Stage 1",
+      "from": "SLIIT",
+      "year": "2025",
+      "url": "https://drive.google.com/file/d/1g-x9ne8bCMCBhegS9pWykP4KZiTWGSDZ/view?usp=sharing"
+    },
+    {
+      "title": "Programming in Python 1",
+      "from": "University of Moratuwa",
+      "year": "2025",
+      "url": "https://drive.google.com/file/d/13nM0wpkaVtN3hZSbMlvmKrv62qJW_SZJ/view?usp=sharing"
+    },
+    {
+      "title": "Web Development 1",
+      "from": "University of Moratuwa",
+      "year": "2025",
+      "url": "https://drive.google.com/file/d/14irbPMYuKXrJ3WnKt3GYj5yCkN86mku2/view?usp=sharing"
+    }
+  ],
+  "contact": {
+    "heading": "Have a problem AI could solve?",
+    "text": "Send a question, a project or just a hello.",
+    "email": "kpjayashan@gmail.com",
+    "links": {
+      "GitHub": "https://github.com/JayashanManodya",
+      "LinkedIn": "https://www.linkedin.com/in/jayashanmanodya/",
+      "Medium": "https://medium.com/@jayashanmanodya"
+    }
+  },
+  "footer": {
+    "left": "© 2027 Jayashan Manodya",
+    "right": "තෙරුවන් සරණයි"
+  }
+}

@@ -2,12 +2,26 @@
 export default {
   content: [
     './index.html',
-    './src/**/*.{js,ts,jsx,tsx}'
+    './src/**/*.{js,ts,jsx,tsx}',
+    // Kept features that are not on the page. Remove this line when you use one again.
+    '!./src/components/unused/**',
   ],
   darkMode: 'class',
   theme: {
+    screens: {
+      sm: '640px',
+      md: '761px',
+      lg: '1024px',
+      xl: '1280px',
+      '2xl': '1536px',
+    },
     extend: {
       colors: {
+        ink: '#111',
+        soft: '#5c5e5b',
+        line: '#e6e7e5',
+        panel: '#f5f6f4',
+        // Used by src/components/unused
         brand: {
           primary: 'var(--brand-primary)',
           'primary-hover': 'var(--brand-primary-hover)',
@@ -19,8 +33,8 @@ export default {
         }
       },
       fontFamily: {
-        sans: ['Inter', '"SF Pro Display"', '"SF Pro Text"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', '"Helvetica Neue"', 'Arial', 'sans-serif'],
-        outfit: ['Inter', 'sans-serif'],
+        sans: ['Geist', '"Noto Sans Sinhala"', 'system-ui', 'sans-serif'],
+        heading: ['SUSE', 'system-ui', 'sans-serif'],
       },
     },
   },

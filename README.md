@@ -1,22 +1,19 @@
 
 # Jayashan Manodya | Portfolio 
 
-A modern, high-performance personal portfolio website built with **React**, **Vite**, and **Tailwind CSS**. Features smooth animations, a dark/light mode toggle, and a responsive design tailored for software engineers.
+A modern, high-performance personal portfolio website built with **React**, **Vite**, and **Tailwind CSS**.
 
 ---
 
 ## Features
 
--  **Dynamic Theme:** Seamless switching between Dark and Light modes.
 -  **Performance:** Built with Vite for ultra-fast development and optimized production builds.
--  **Animations:** Powered by Framer Motion for premium-feel transitions and micro-interactions.
+-  **Stacking project cards and hover details:** Plain CSS and a small React hook (`src/hooks/useCardStack.ts`).
 -  **Fully Responsive:** Optimized for all screen sizes (Mobile, Tablet, Desktop).
--  **Contact Form:** Integrated with Resend for reliable email delivery.
+-  **Easy to edit:** All the text, links and colours are in `src/data/content.json`.
 -  **Tech Stack:**
     - **Frontend:** React 18, TypeScript, Tailwind CSS
-    - **Animation:** Framer Motion
     - **Icons:** Lucide React
-    - **Backend/API:** Node.js (Vite environment), Resend API
 
 ---
 
@@ -62,14 +59,12 @@ A modern, high-performance personal portfolio website built with **React**, **Vi
 
 ```text
 /
-├── api/             # Backend/API handlers (Resend integration)
-├── public/          # Static assets (images, icons)
+├── public/          # Static assets (pictures, icons, fonts)
 ├── src/
-│   ├── components/  # Reusable UI & Section components
-│   ├── contexts/    # Context providers (Theme, etc.)
-│   ├── data/        # Static project/skill data
+│   ├── components/  # UI and section components (unused/ holds features kept but not shown)
+│   ├── data/        # content.json: all the text on the page
+│   ├── hooks/       # Project card stacking
 │   ├── pages/       # Main page layouts
-│   ├── theme/       # Global theme configurations
 │   ├── App.tsx      # Main application entry
 │   └── index.css    # Global styles & Tailwind directives
 └── tailwind.config.js # Tailwind CSS configuration
