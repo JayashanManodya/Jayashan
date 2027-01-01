@@ -21,6 +21,8 @@ export default {
         soft: '#5c5e5b',
         line: '#e6e7e5',
         panel: '#f5f6f4',
+        navy: '#11151c',
+        orange: '#f65200',
         // Used by src/components/unused
         brand: {
           primary: 'var(--brand-primary)',

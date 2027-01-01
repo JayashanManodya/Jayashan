@@ -1,9 +1,9 @@
 import { CSSProperties, MouseEvent, useEffect, useRef } from 'react';
 import { ArrowUpRight, X } from 'lucide-react';
-import { asset, ProjectInfo, projects } from '../../data/content';
+import { asset, Project, projects } from '../../data/content';
 
 interface ProjectDialogProps {
-  project: ProjectInfo;
+  project: Project;
   onClose: () => void;
 }
 
@@ -43,7 +43,7 @@ export function ProjectDialog({ project, onClose }: ProjectDialogProps) {
         <header>
           <div>
             <h2 id="project-dialog-title">{project.name}</h2>
-            <p>{project.field ?? project.text}</p>
+            <p>{project.field}</p>
           </div>
           <button type="button" aria-label="Close" onClick={() => dialogRef.current?.close()}>
             <X size={22} aria-hidden="true" />
@@ -52,7 +52,7 @@ export function ProjectDialog({ project, onClose }: ProjectDialogProps) {
 
         {/* tabIndex lets keyboard users scroll the text */}
         <div className="project-dialog-body" tabIndex={0} role="region" aria-labelledby="project-dialog-title">
-          {project.headline && <p className="project-dialog-headline">{project.headline}</p>}
+          <p className="project-dialog-headline">{project.headline}</p>
           {project.picture && <img src={asset(project.picture)} alt={project.name} />}
 
           {details.about.map((text) => (

@@ -11,15 +11,13 @@
     "cvUrl": "https://drive.google.com/file/d/1ip-q2pTCLC_TaEAd83SjLOFeFTao0m34/view?usp=sharing"
   },
   "hero": {
-    "label": "Now at Axio 360 Ventures",
-    "heading": "I’m Jayashan, an AI Engineer Intern.",
-    "text": "I study Artificial Intelligence at SLIIT in Sri Lanka. I work with machine learning, deep learning, generative AI and software engineering.",
-    "buttons": [
-      "See my projects",
-      "Email me"
-    ],
-    "photo": "assets/hero.webp",
-    "photoAlt": "Jayashan Manodya, arms crossed, smiling. One side of the photo breaks into small squares."
+    "greeting": "Hello, I’m Jayashan",
+    "heading": "AI Engineer Intern Working with Generative AI Agents and Software Engineering",
+    "jobLabel": "AI Engineer at Axio 360 Ventures",
+    "studyLabel": "AI Undergraduate",
+    "button": "See My Projects",
+    "photo": "assets/hero-cutout.webp",
+    "photoAlt": "Jayashan Manodya, arms crossed, smiling."
   },
   "toolStrip": [
     {
@@ -27,16 +25,76 @@
       "logo": "assets/tool-logos/pytorch.svg"
     },
     {
-      "name": "Scikit-learn",
-      "logo": "assets/tool-logos/scikit-learn.svg"
+      "name": "TensorFlow",
+      "logo": "assets/tool-logos/tensorflow.svg"
     },
     {
       "name": "YOLO",
       "logo": "assets/tool-logos/yolo.svg"
     },
     {
+      "name": "OpenCV",
+      "logo": "assets/tool-logos/opencv.svg"
+    },
+    {
+      "name": "PaddleOCR",
+      "logo": "assets/tool-logos/paddleocr.svg"
+    },
+    {
       "name": "LangGraph",
       "logo": "assets/tool-logos/langgraph.svg"
+    },
+    {
+      "name": "LangChain",
+      "logo": "assets/tool-logos/langchain.svg"
+    },
+    {
+      "name": "MCP",
+      "logo": "assets/tool-logos/mcp.svg"
+    },
+    {
+      "name": "OpenAI",
+      "logo": "assets/tool-logos/openai.svg"
+    },
+    {
+      "name": "Pinecone",
+      "logo": "assets/tool-logos/pinecone.webp"
+    },
+    {
+      "name": "LangSmith",
+      "logo": "assets/tool-logos/langsmith.svg"
+    },
+    {
+      "name": "Langfuse",
+      "logo": "assets/tool-logos/langfuse.svg"
+    },
+    {
+      "name": "LM Studio",
+      "logo": "assets/tool-logos/lm-studio.webp"
+    },
+    {
+      "name": "llama.cpp",
+      "logo": "assets/tool-logos/llama-cpp.svg"
+    },
+    {
+      "name": "Scikit-learn",
+      "logo": "assets/tool-logos/scikit-learn.svg"
+    },
+    {
+      "name": "XGBoost",
+      "logo": "assets/tool-logos/xgboost.webp"
+    },
+    {
+      "name": "CatBoost",
+      "logo": "assets/tool-logos/catboost.webp"
+    },
+    {
+      "name": "Pandas",
+      "logo": "assets/tool-logos/pandas.svg"
+    },
+    {
+      "name": "NumPy",
+      "logo": "assets/tool-logos/numpy.svg"
     },
     {
       "name": "FastAPI",
@@ -47,12 +105,64 @@
       "logo": "assets/tool-logos/spring-boot.svg"
     },
     {
+      "name": "Flask",
+      "logo": "assets/tool-logos/flask.svg"
+    },
+    {
       "name": "React",
       "logo": "assets/tool-logos/react.svg"
     },
     {
+      "name": "Tailwind CSS",
+      "logo": "assets/tool-logos/tailwind-css.svg"
+    },
+    {
       "name": "PostgreSQL",
       "logo": "assets/tool-logos/postgresql.svg"
+    },
+    {
+      "name": "MySQL",
+      "logo": "assets/tool-logos/mysql.svg"
+    },
+    {
+      "name": "MongoDB",
+      "logo": "assets/tool-logos/mongodb.svg"
+    },
+    {
+      "name": "Docker",
+      "logo": "assets/tool-logos/docker.svg"
+    },
+    {
+      "name": "Git",
+      "logo": "assets/tool-logos/git.svg"
+    },
+    {
+      "name": "n8n",
+      "logo": "assets/tool-logos/n8n.svg"
+    },
+    {
+      "name": "Python",
+      "logo": "assets/tool-logos/python.svg"
+    },
+    {
+      "name": "Java",
+      "logo": "assets/tool-logos/java.svg"
+    },
+    {
+      "name": "TypeScript",
+      "logo": "assets/tool-logos/typescript.svg"
+    },
+    {
+      "name": "JavaScript",
+      "logo": "assets/tool-logos/javascript.svg"
+    },
+    {
+      "name": "C++",
+      "logo": "assets/tool-logos/cplusplus.svg"
+    },
+    {
+      "name": "SQL",
+      "logo": "assets/tool-logos/sql.svg"
     }
   ],
   "whatIDo": {
@@ -627,7 +737,7 @@
           "stack": [
             {
               "name": "AI",
-              "tools": "LangGraph, LangChain, MCP, OpenAI API, FastAPI"
+              "tools": "LangGraph, LangChain, MCP, OpenAI, FastAPI"
             },
             {
               "name": "Backend",
@@ -934,13 +1044,26 @@
             }
           ]
         }
-      }
-    ],
-    "shortList": [
+      },
       {
+        "order": 12,
         "name": "BookLink",
-        "text": "Community book exchange app",
-        "tools": "React Native, Express",
+        "field": "Mobile app",
+        "headline": "Swap books with people near you",
+        "facts": [
+          {
+            "title": "Meet and swap",
+            "text": "Agree a place and time in the app"
+          },
+          {
+            "title": "Built-in chat",
+            "text": "Talk inside each request"
+          }
+        ],
+        "tools": "React Native, Expo, Express, MongoDB",
+        "picture": "assets/projects/booklink.webp",
+        "cardColour": "#dcf7ef",
+        "glowColour": "#8adfc5",
         "details": {
           "about": [
             "BookLink helps people swap books face to face. Book swaps are often spread across social posts and messages, so this app puts the listings, requests, meet-ups and reviews in one place."
@@ -991,15 +1114,27 @@
               "url": "https://github.com/JayashanManodya/BookLink"
             }
           ]
-        },
-        "cardColour": "#dcf7ef",
-        "glowColour": "#8adfc5",
-        "picture": null
+        }
       },
       {
+        "order": 13,
         "name": "InkSpire",
-        "text": "Online bookstore in Java",
-        "tools": "Jakarta EE",
+        "field": "Software engineering",
+        "headline": "An online bookstore made with Java",
+        "facts": [
+          {
+            "title": "Shop",
+            "text": "Cart, orders and order tracking"
+          },
+          {
+            "title": "Admin dashboard",
+            "text": "Manage books, stock and orders"
+          }
+        ],
+        "tools": "Java, Jakarta EE, Servlets, JSP. University team project.",
+        "picture": "assets/projects/inkspire.webp",
+        "cardColour": "#fde6f0",
+        "glowColour": "#f5a9cb",
         "details": {
           "about": [
             "InkSpire is an online bookstore made with Java. Customers browse and buy books, and the shop owner manages everything from a dashboard.",
@@ -1043,15 +1178,27 @@
               "url": "https://github.com/JayashanManodya/Inkspire_Bookstore"
             }
           ]
-        },
-        "cardColour": "#fde6f0",
-        "glowColour": "#f5a9cb",
-        "picture": "assets/projects/inkspire.webp"
+        }
       },
       {
+        "order": 14,
         "name": "Room comfort control",
-        "text": "Controls temperature and light with sensors",
-        "tools": "IoT, ESP8266",
+        "field": "IoT",
+        "headline": "Keeps a room comfortable by itself",
+        "facts": [
+          {
+            "title": "Sensors",
+            "text": "Light, temperature and humidity"
+          },
+          {
+            "title": "Phone control",
+            "text": "Readings and blinds in the Blynk app"
+          }
+        ],
+        "tools": "ESP8266, C++, Blynk. University team project.",
+        "picture": "assets/projects/room.webp",
+        "cardColour": "#e6f1ff",
+        "glowColour": "#9cc6ff",
         "details": {
           "about": [
             "A small hardware system that keeps a room comfortable by itself. Sensors measure light, temperature and humidity, and the system moves the blinds and turns devices on or off.",
@@ -1099,10 +1246,7 @@
               "url": "https://github.com/JayashanManodya/Automated-Room-Comfort-Control-System"
             }
           ]
-        },
-        "cardColour": "#e6f1ff",
-        "glowColour": "#9cc6ff",
-        "picture": "assets/projects/room.webp"
+        }
       }
     ],
     "popupHeadings": {
@@ -1197,7 +1341,6 @@
           "Scikit-learn",
           "XGBoost",
           "CatBoost",
-          "LightGBM",
           "Pandas",
           "NumPy"
         ],
@@ -1220,8 +1363,12 @@
           "LangGraph",
           "LangChain",
           "MCP",
-          "OpenAI API",
-          "Pinecone"
+          "OpenAI",
+          "Pinecone",
+          "LangSmith",
+          "Langfuse",
+          "LM Studio",
+          "llama.cpp"
         ],
         "icon": "assets/icons/message-square.svg"
       },

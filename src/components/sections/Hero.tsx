@@ -1,26 +1,26 @@
-import { ArrowRight } from 'lucide-react';
+import { MousePointer2 } from 'lucide-react';
 import { asset, hero } from '../../data/content';
+import { PillLink } from '../ui/PillLink';
 
 export function Hero() {
-  const [projectsLabel, emailLabel] = hero.buttons;
-
   return (
     <section id="top" className="framed hero">
-      <div>
-        <span className="hero-label">{hero.label}</span>
-        <h1 className="fade-text">{hero.heading}</h1>
-        <p className="max-w-[430px] text-[18.5px] text-soft">{hero.text}</p>
-        <div className="mt-8 flex flex-wrap gap-3 md:mt-[34px]">
-          <a className="btn" href="#projects">
-            {projectsLabel}
-            <ArrowRight size={19} className="flex-none" aria-hidden="true" />
-          </a>
-          <a className="btn btn-outline" href="#contact">
-            {emailLabel}
-          </a>
+      <div className="hero-portrait">
+        <div className="hero-photo">
+          <img src={asset(hero.photo)} width={1080} height={1080} alt={hero.photoAlt} />
         </div>
+        <p className="hero-tag is-job">
+          <MousePointer2 aria-hidden="true" />
+          {hero.jobLabel}
+        </p>
+        <p className="hero-tag is-study">
+          <MousePointer2 aria-hidden="true" />
+          {hero.studyLabel}
+        </p>
       </div>
-      <img src={asset(hero.photo)} width={960} height={960} alt={hero.photoAlt} />
+      <p className="hero-greeting">{hero.greeting}</p>
+      <h1>{hero.heading}</h1>
+      <PillLink href="#projects">{hero.button}</PillLink>
     </section>
   );
 }
