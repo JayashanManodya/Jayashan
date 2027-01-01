@@ -2,16 +2,19 @@ import content from './content.json';
 
 // All the text, links, colours and picture paths live in content.json. Edit that file to change the page.
 
-/** What the pop-up shows. Both the cards and the short list have it. */
-export interface ProjectInfo {
+export interface Project {
+  order: number;
   name: string;
-  field?: string;
-  text?: string;
-  headline?: string;
+  field: string;
+  headline: string;
+  facts: { title: string; text: string }[];
   tools: string;
   picture: string | null;
   cardColour: string;
   glowColour: string;
+  /** Shown as a small chat drawing when there is no picture. */
+  chat?: string[];
+  /** What the pop-up shows. */
   details: {
     about: string[];
     features: { title: string; text: string }[];
@@ -22,20 +25,10 @@ export interface ProjectInfo {
   };
 }
 
-export interface Project extends ProjectInfo {
-  order: number;
-  field: string;
-  headline: string;
-  facts: { title: string; text: string }[];
-  /** Shown as a small chat drawing when there is no picture. */
-  chat?: string[];
-}
-
 export const { nav, hero, toolStrip, whatIDo, experience, tools, writing, certificates, contact, footer } = content;
 export const projects = content.projects as {
   heading: string;
   cards: Project[];
-  shortList: ProjectInfo[];
   popupHeadings: { features: string; stack: string };
 };
 

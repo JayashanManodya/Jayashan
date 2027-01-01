@@ -17,6 +17,27 @@
 }
 
 @font-face {
+  font-family: Manrope;
+  src: url('/assets/fonts/manrope-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url('/assets/fonts/poppins-latin-500-normal.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url('/assets/fonts/poppins-latin-600-normal.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
   font-family: 'Noto Sans Sinhala';
   src: url('/assets/fonts/noto-sans-sinhala-sinhala-500-normal.woff2') format('woff2');
   font-display: swap;
@@ -30,6 +51,7 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 96px;
+    --header-height: 78px; /* the menu and the space above it */
   }
 
   /* overflow-x must stay "clip": hidden, auto or scroll would stop the project cards sticking. */
@@ -123,16 +145,40 @@
     border-right: 2px solid #111;
   }
 
-  .hero::before,
-  .hero::after {
-    top: -1px;
-    background: none;
-    border-top: 2px solid #111;
+  .page-frame {
+    width: min(1720px, 100% - clamp(32px, 4vw, 72px));
+    margin-inline: auto;
+  }
+
+  /* Closes the frame at the end of the page: a line with a black corner on each side */
+  .page-end {
+    @apply relative border-b border-line;
+  }
+
+  .page-end::before,
+  .page-end::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    box-sizing: content-box;
+    width: 19px;
+    height: 19px;
+    border-bottom: 2px solid #111;
+  }
+
+  .page-end::before {
+    left: -1px;
+    border-left: 2px solid #111;
+  }
+
+  .page-end::after {
+    right: -1px;
+    border-right: 2px solid #111;
   }
 
   /* Menu */
   .site-nav {
-    @apply sticky top-3.5 z-50 mx-auto mb-8 mt-3.5 flex h-16 w-fit max-w-[calc(100%-32px)] items-center gap-4 rounded-[40px] pl-5 pr-2 font-[520] md:mb-[34px] md:mt-7 md:h-[66px] md:gap-[30px] md:pl-[30px] md:pr-[9px] md:text-[16.5px];
+    @apply sticky top-3.5 z-50 mx-auto mt-3.5 flex h-16 w-fit max-w-[calc(100%-32px)] items-center gap-4 rounded-[40px] pl-5 pr-2 font-[520] md:mt-7 md:h-[66px] md:gap-[30px] md:pl-[30px] md:pr-[9px] md:text-[16.5px];
     background: #fffffff2;
     box-shadow: 0 0 0 1px #e6e7e5, 0 10px 30px #00000012;
   }
@@ -141,40 +187,158 @@
     @apply font-heading text-[20px] font-[620] leading-[normal] md:border-r md:border-[#e0e1df] md:pr-7;
   }
 
-  /* Hero */
+  /* A rounded label with a round arrow next to it */
+  .pill-link {
+    @apply inline-flex text-[17px] font-semibold tracking-[-0.01em] text-white;
+    font-family: Manrope, system-ui, sans-serif;
+  }
+
+  .pill-link span {
+    @apply flex items-center justify-center whitespace-nowrap rounded-full bg-ink px-[22px];
+    height: 50px;
+  }
+
+  .pill-link span + span {
+    @apply px-0;
+    width: 50px;
+  }
+
+  .pill-link svg {
+    @apply h-6 w-6 transition-transform duration-200;
+  }
+
+  .pill-link:hover svg {
+    transform: rotate(45deg);
+  }
+
+  /* First screen: the hero and the tool logos, under the menu */
+  .first-screen {
+    @apply flex flex-col;
+    min-height: 100svh;
+    margin-top: calc(-1 * var(--header-height));
+    padding-top: calc(var(--header-height) + 20px);
+  }
+
   .hero {
-    @apply grid min-h-[600px] grid-cols-1 items-center gap-8 md:grid-cols-[minmax(0,1fr)_min(43%,486px)] md:gap-0 min-[1100px]:grid-cols-[minmax(0,1fr)_min(42%,540px)] min-[1100px]:items-start;
-    padding: clamp(20px, 5vw, 56px);
+    @apply flex flex-auto flex-col items-center justify-center px-5 pb-9 pt-16 text-center md:pt-7;
+  }
+
+  .hero::before,
+  .hero::after {
+    top: -1px;
+    background: none;
+    border-top: 2px solid #111;
+  }
+
+  .hero-portrait {
+    @apply relative;
+    width: clamp(165px, 23svh, 240px);
+  }
+
+  .hero-photo {
+    @apply relative overflow-hidden rounded-full;
+    aspect-ratio: 203 / 244;
+    background: linear-gradient(170deg, #fe9455, #f65200);
+  }
+
+  /* Only the head and shoulders of the photo are in view */
+  .hero-photo img {
+    @apply absolute max-w-none;
+    top: 0;
+    left: -24%;
+    width: 133%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  /* Labels with a mouse pointer, like two people on a shared board */
+  .hero-tag {
+    @apply absolute whitespace-nowrap px-3 py-1.5 text-[13.5px] font-medium md:px-[15px] md:py-[7px] md:text-[14px] lg:text-[15.5px];
+    font-family: Manrope, system-ui, sans-serif;
+    animation: hero-tag 7s ease-in-out infinite;
+  }
+
+  .hero-tag svg {
+    @apply absolute h-[22px] w-[22px];
+    fill: currentColor;
+    stroke-width: 2.5;
+  }
+
+  .hero-tag.is-job {
+    @apply rounded-[18px] rounded-tl-none bg-navy text-white;
+    right: calc(50% - 43vw);
+    bottom: calc(100% + 6px);
+  }
+
+  .hero-tag.is-job svg {
+    @apply text-orange;
+    right: calc(100% - 4px);
+    bottom: calc(100% - 4px);
+  }
+
+  .hero-tag.is-study {
+    @apply rounded-[20px] rounded-tr-none bg-[#c8ff80] text-[#2f3a1c];
+    left: calc(50% - 43vw);
+    top: calc(100% - 12px);
+    animation-delay: -3.5s;
+  }
+
+  .hero-tag.is-study svg {
+    @apply -scale-x-100 text-black max-md:hidden;
+    left: calc(100% + 4px);
+    bottom: calc(100% + 2px);
+  }
+
+  @media (min-width: 761px) {
+    .first-screen {
+      --header-height: 94px;
+    }
+
+    .hero-tag.is-job {
+      right: auto;
+      bottom: auto;
+      left: calc(100% + clamp(12px, 18vw - 135px, 130px));
+      top: 46%;
+    }
+
+    .hero-tag.is-study {
+      left: auto;
+      right: calc(100% + clamp(40px, 9vw, 145px));
+      top: 92%;
+    }
+  }
+
+  @keyframes hero-tag {
+    0%,
+    100% {
+      transform: none;
+    }
+
+    35% {
+      transform: translate(10px, -9px);
+    }
+
+    70% {
+      transform: translate(-7px, 7px);
+    }
+  }
+
+  .hero-greeting {
+    @apply mt-12 font-medium tracking-[-0.02em] text-[#515459] md:mt-10;
+    font-family: Poppins, system-ui, sans-serif;
+    font-size: clamp(21px, 2.3vw, 31px);
   }
 
   .hero h1 {
-    position: relative;
-    z-index: 1;
-    width: max-content;
-    max-width: min(600px, 82vw);
-    margin: 26px 0 20px;
-    font-size: clamp(38px, 4.3vw, 60px);
-    background-image: linear-gradient(95deg, #6c6c6c, #111 30%);
+    @apply mb-8 mt-2 font-semibold tracking-[-0.045em] text-navy;
+    max-width: 14em;
+    text-wrap: wrap;
+    font-family: Poppins, system-ui, sans-serif;
+    font-size: clamp(31px, min(4.2vw, 6.4svh), 64px);
+    line-height: 1.13;
   }
 
-  .hero > img {
-    border-radius: 30px;
-  }
-
-  .hero-label {
-    @apply inline-flex items-center gap-2.5 rounded-[20px] bg-[#e4f9d8] px-[17px] py-1.5 text-[15.5px] font-[550] leading-[1.35] text-[#1f6b10] md:leading-[1.65];
-  }
-
-  .hero-label::before {
-    content: '';
-    flex: none;
-    width: 8px;
-    height: 8px;
-    border-radius: 4px;
-    background: #2c9a16;
-  }
-
-  /* Tool logos and footer */
+  /* Footer */
   .bar {
     @apply flex flex-wrap justify-center gap-x-[30px] gap-y-2 py-7 md:justify-between;
   }
@@ -184,13 +348,77 @@
   }
 
   .tool-strip {
-    @apply font-heading text-[19px] font-semibold leading-[normal] md:py-[30px] md:leading-[1.6] min-[1100px]:flex-nowrap min-[1100px]:gap-0;
-    padding-inline: clamp(18px, 2.6vw, 28px);
+    @apply px-0 py-7 text-[20px] font-semibold leading-[1.6] tracking-[-0.02em] text-[#42474d] md:text-[22px];
+    font-family: Poppins, system-ui, sans-serif;
+  }
+
+  .tool-strip-window {
+    overflow: hidden;
+    mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  }
+
+  .tool-strip-track {
+    display: flex;
+    width: max-content;
+    min-width: 200%;
+    animation: tool-strip 140s linear infinite;
+  }
+
+  .tool-strip-window:hover .tool-strip-track {
+    animation-play-state: paused;
+  }
+
+  .tool-strip ul {
+    @apply flex flex-[1_0_auto] justify-around;
+  }
+
+  .tool-strip li {
+    @apply flex items-center gap-2.5 whitespace-nowrap px-6 md:px-8;
   }
 
   .tool-strip img {
-    width: 24px;
-    height: 24px;
+    width: auto;
+    height: 32px;
+    filter: grayscale(1) brightness(0.7);
+    transition: filter 0.2s;
+  }
+
+  .tool-strip li:hover img {
+    filter: none;
+  }
+
+  @keyframes tool-strip {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  /* Standing still: one list that wraps */
+  @media (prefers-reduced-motion: reduce) {
+    .tool-strip-window {
+      mask-image: none;
+    }
+
+    .tool-strip-track {
+      width: auto;
+      min-width: 0;
+    }
+
+    .tool-strip ul {
+      @apply flex-auto flex-wrap justify-center gap-y-3;
+    }
+
+    .tool-strip ul + ul {
+      display: none;
+    }
+
+    .tool-strip li {
+      @apply gap-2 px-2.5 text-[16px] md:px-5 md:text-[18px];
+    }
+
+    .tool-strip img {
+      height: 22px;
+    }
   }
 
   .site-footer {
@@ -208,12 +436,27 @@
     background: var(--card);
     box-shadow:
       0 0 0 1px color-mix(in srgb, var(--glow) 55%, #fff),
-      0 -3px 24px var(--glow),
+      0 -2px var(--edge-glow, 24px) var(--glow),
       0 0 56px color-mix(in srgb, var(--glow) 60%, transparent);
   }
 
   .project-title {
     @apply mb-[26px] flex w-full flex-none items-center gap-4 border-b-2 border-[#ffffffb8] pb-3.5 pt-[18px] text-start text-[17px];
+  }
+
+  /* Set by useCardStack while other cards cover this one. Only the words move, not the button around them. */
+  .project-title > * {
+    translate: 0 var(--name-shift, 0);
+  }
+
+  .project-title b,
+  .project-title span {
+    transform: scale(var(--name-scale, 1));
+    transform-origin: left center;
+  }
+
+  .project-title span {
+    transform-origin: right center;
   }
 
   .project-title svg {
@@ -235,7 +478,7 @@
 
   .project-body {
     @apply grid flex-1 items-center gap-10;
-    grid-template-columns: minmax(0, 1fr) min(48%, 540px);
+    grid-template-columns: minmax(0, 1fr) min(48%, 540px, max(260px, (100svh - 660px) * 1.9)); /* smaller in a low window, so all the names fit above */
   }
 
   .project-body h3 {
@@ -318,16 +561,30 @@
 
     .project-picture {
       order: -1;
+      width: 100%;
+      max-height: max(90px, 100svh - 610px);
     }
 
     .project-chat {
-      gap: 5px;
-      padding: 12px;
-      font-size: 14px;
+      gap: 4px;
+      max-height: none;
+      aspect-ratio: auto;
+      padding: 8px 12px;
+      font-size: 13px;
     }
 
     .project-chat span {
-      padding: 5px 13px;
+      padding: 3px 12px;
+    }
+  }
+
+  @media (max-height: 720px) and (max-width: 760px) {
+    .project-chat span:nth-child(3) {
+      display: none;
+    }
+
+    .project-body h3 {
+      font-size: 23px;
     }
   }
 
@@ -339,10 +596,6 @@
     .project-title {
       margin-bottom: 14px;
       padding: 18px 0 10px;
-    }
-
-    .project-body {
-      grid-template-columns: minmax(0, 1fr) min(44%, 400px);
     }
 
     .project-body h3 {

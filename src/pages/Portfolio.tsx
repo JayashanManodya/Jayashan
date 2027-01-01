@@ -13,17 +13,23 @@ export function Portfolio() {
   return (
     <>
       <Navbar />
-      {/* Do not put overflow hidden, auto or scroll on this frame: it stops the project cards sticking. */}
-      <main className="mx-auto w-[min(1720px,100%-clamp(32px,4vw,72px))] border-x border-line md:mb-[50px]">
-        <Hero />
-        <ToolStrip />
-        <WhatIDo />
-        <Projects />
-        <Experience />
-        <Tools />
-        <Writing />
-        <Contact />
-        <Footer />
+      <main>
+        <div className="first-screen">
+          <div className="page-frame flex flex-auto flex-col border-x border-line">
+            <Hero />
+            <ToolStrip />
+          </div>
+        </div>
+        {/* Do not put overflow hidden, auto or scroll on this frame: it stops the project cards sticking. */}
+        <div className="page-frame page-end mb-6 border-x border-line md:mb-[50px]">
+          <WhatIDo />
+          <Projects />
+          <Experience />
+          <Tools />
+          <Writing />
+          <Contact />
+          <Footer />
+        </div>
       </main>
     </>
   );
