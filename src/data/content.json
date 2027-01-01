@@ -1,0 +1,1319 @@
+{
+  "nav": {
+    "name": "Jayashan",
+    "links": [
+      "Projects",
+      "Experience",
+      "Tools",
+      "Writing"
+    ],
+    "button": "View CV",
+    "cvUrl": "https://drive.google.com/file/d/1ip-q2pTCLC_TaEAd83SjLOFeFTao0m34/view?usp=sharing"
+  },
+  "hero": {
+    "label": "Now at Axio 360 Ventures",
+    "heading": "I’m Jayashan, an AI Engineer Intern.",
+    "text": "I study Artificial Intelligence at SLIIT in Sri Lanka. I work with machine learning, deep learning, generative AI and software engineering.",
+    "buttons": [
+      "See my projects",
+      "Email me"
+    ],
+    "photo": "assets/hero.webp",
+    "photoAlt": "Jayashan Manodya, arms crossed, smiling. One side of the photo breaks into small squares."
+  },
+  "toolStrip": [
+    {
+      "name": "PyTorch",
+      "logo": "assets/tool-logos/pytorch.svg"
+    },
+    {
+      "name": "Scikit-learn",
+      "logo": "assets/tool-logos/scikit-learn.svg"
+    },
+    {
+      "name": "YOLO",
+      "logo": "assets/tool-logos/yolo.svg"
+    },
+    {
+      "name": "LangGraph",
+      "logo": "assets/tool-logos/langgraph.svg"
+    },
+    {
+      "name": "FastAPI",
+      "logo": "assets/tool-logos/fastapi.svg"
+    },
+    {
+      "name": "Spring Boot",
+      "logo": "assets/tool-logos/spring-boot.svg"
+    },
+    {
+      "name": "React",
+      "logo": "assets/tool-logos/react.svg"
+    },
+    {
+      "name": "PostgreSQL",
+      "logo": "assets/tool-logos/postgresql.svg"
+    }
+  ],
+  "whatIDo": {
+    "heading": "What I do",
+    "items": [
+      {
+        "title": "Generative AI",
+        "text": "Chat assistants, AI agents and answers from documents.",
+        "picture": "assets/what-i-do/generative-ai.svg"
+      },
+      {
+        "title": "Deep learning",
+        "text": "Object detection, disease detection and reading text from photos.",
+        "picture": "assets/what-i-do/deep-learning.svg"
+      },
+      {
+        "title": "Software engineering",
+        "text": "APIs, web apps and databases that put models to work.",
+        "picture": "assets/what-i-do/software-engineering.svg"
+      },
+      {
+        "title": "Machine learning",
+        "text": "Price prediction, forecasting and comparing models.",
+        "picture": "assets/what-i-do/machine-learning.svg"
+      }
+    ]
+  },
+  "projects": {
+    "heading": "Some of my projects",
+    "cards": [
+      {
+        "order": 1,
+        "name": "Tallybee",
+        "field": "Generative AI",
+        "headline": "Type what you spent and AI writes it down",
+        "facts": [
+          {
+            "title": "You approve",
+            "text": "Nothing is saved until you push Save"
+          },
+          {
+            "title": "Web and Telegram",
+            "text": "The same assistant in both"
+          }
+        ],
+        "tools": "LangGraph, FastAPI, PostgreSQL, React",
+        "picture": "assets/projects/tallybee.webp",
+        "cardColour": "#fff3dc",
+        "glowColour": "#f7d283",
+        "details": {
+          "about": [
+            "Tallybee is a private finance app with an AI assistant. Write “lunch 1500 cash” in the web chat or in Telegram, and the assistant turns it into a draft entry. You check it and push Save.",
+            "It has three parts: a finance backend, a web app and a separate AI agent. The agent can read, draft and suggest, but it cannot save anything by itself. The finance side also works without it."
+          ],
+          "features": [
+            {
+              "title": "Write it like a message",
+              "text": "Understands everyday sentences, such as “got salary 150000 to ABC Bank”, and asks for anything that is missing."
+            },
+            {
+              "title": "Ask about your money",
+              "text": "Answers questions such as “how much did I spend on food this month?”"
+            },
+            {
+              "title": "You stay in control",
+              "text": "The assistant can suggest changes to saved data, and you approve or reject each one."
+            },
+            {
+              "title": "Telegram and voice",
+              "text": "The Telegram bot has buttons to save, cancel, approve and reject. The web chat takes voice input in English, in browsers that support it."
+            },
+            {
+              "title": "Accounts and budgets",
+              "text": "A dashboard with net worth, balances, income, expenses, transfers and monthly limits."
+            },
+            {
+              "title": "Reports",
+              "text": "Income statement, cash flow, largest expenses and month comparison, as PDF or CSV."
+            },
+            {
+              "title": "Private by design",
+              "text": "Google sign-in for approved addresses only, with each person’s data kept separate in the database."
+            }
+          ],
+          "stepsTitle": "How it works",
+          "steps": [
+            "You write “lunch 1500 cash”.",
+            "The language model picks out the type, amount, category, account and date.",
+            "The agent sends these to the backend, which checks them and keeps a draft.",
+            "You see a card with the details. If something is missing, the card asks for it.",
+            "You push Save, and only then is it written to your records."
+          ],
+          "stack": [
+            {
+              "name": "AI",
+              "tools": "LangGraph, LangChain, OpenAI, aiogram"
+            },
+            {
+              "name": "Backend",
+              "tools": "Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL"
+            },
+            {
+              "name": "Frontend",
+              "tools": "React, TypeScript, Vite, TanStack Query, Recharts"
+            },
+            {
+              "name": "Testing and hosting",
+              "tools": "pytest, Vitest, GitHub Actions, Vercel, Neon"
+            }
+          ],
+          "links": [
+            {
+              "label": "Watch the demo",
+              "url": "https://drive.google.com/file/d/1ujfJgixdfUhphA03XrN40j1i8FT7qpXI/view?usp=sharing"
+            },
+            {
+              "label": "Open the website",
+              "url": "https://tellybee.vercel.app/"
+            }
+          ]
+        }
+      },
+      {
+        "order": 2,
+        "name": "WikiMind",
+        "field": "Generative AI",
+        "headline": "Loose documents become a wiki that answers questions",
+        "facts": [
+          {
+            "title": "Linked pages",
+            "text": "Browse every topic as a graph"
+          },
+          {
+            "title": "With sources",
+            "text": "Each answer links to its page"
+          }
+        ],
+        "tools": "LangGraph, LlamaParse, Pinecone, React",
+        "picture": "assets/projects/wiki.webp",
+        "cardColour": "#e6f1ff",
+        "glowColour": "#9cc6ff",
+        "details": {
+          "about": [
+            "WikiMind turns loose documents into a linked, Wikipedia-style knowledge base, and then answers questions from it. The idea comes from Andrej Karpathy’s LLM Wiki concept.",
+            "You upload your files, the system writes the wiki pages and connects them, and you can read the pages, explore them as a graph, or ask questions in chat."
+          ],
+          "features": [
+            {
+              "title": "Many file types",
+              "text": "Reads PDF, Word, Excel, CSV, text, Markdown, PowerPoint and HTML, including tables."
+            },
+            {
+              "title": "Answers with sources",
+              "text": "Answers come only from the stored pages, and each one links to the page it used."
+            },
+            {
+              "title": "Knowledge graph",
+              "text": "An interactive 2D graph with zoom, pan and a preview for every topic."
+            },
+            {
+              "title": "Faster uploads",
+              "text": "Content enrichment and knowledge extraction run in one LLM call, which cut processing time by 50%."
+            },
+            {
+              "title": "Tested answers",
+              "text": "Scored 100% for correctness and groundedness in LangSmith on a 20-question test set."
+            },
+            {
+              "title": "Private accounts",
+              "text": "Google sign-in, with each person’s data kept separate and chats saved across devices."
+            }
+          ],
+          "stepsTitle": "How it works",
+          "steps": [
+            "You upload a document and LlamaParse or PyMuPDF reads its text, layout and tables.",
+            "The text is cleaned, and an LLM pulls out the topics and how they connect.",
+            "The system writes the wiki pages and saves the links between them.",
+            "The pages are turned into embeddings and stored in Pinecone.",
+            "When you ask a question, a LangGraph agent finds the right pages and answers with links to them."
+          ],
+          "stack": [
+            {
+              "name": "AI",
+              "tools": "LangGraph, LangSmith, OpenAI, LlamaParse, Pinecone"
+            },
+            {
+              "name": "Backend",
+              "tools": "Python, FastAPI, Turso"
+            },
+            {
+              "name": "Frontend",
+              "tools": "React, Vite"
+            }
+          ],
+          "links": [
+            {
+              "label": "Watch the demo",
+              "url": "https://drive.google.com/file/d/1JmHts0mBUX8YFqG5hovSccwJZDmMnPfY/view?usp=sharing"
+            },
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/JayashanManodya/WikiMind"
+            }
+          ]
+        }
+      },
+      {
+        "order": 3,
+        "name": "KIKO",
+        "field": "Generative AI",
+        "headline": "Shop on Kapruka.com by chatting",
+        "facts": [
+          {
+            "title": "3 agents",
+            "text": "Search, checkout and order tracking"
+          },
+          {
+            "title": "3 languages",
+            "text": "English, Sinhala and Tamil"
+          }
+        ],
+        "tools": "LangGraph, MCP, FastAPI, Next.js",
+        "picture": "assets/projects/kiko.webp",
+        "cardColour": "#eee9ff",
+        "glowColour": "#bcaaf6",
+        "details": {
+          "about": [
+            "KIKO is a shopping assistant for Kapruka.com. Instead of moving through menus and pages, you chat, and it finds products, fills your cart, places the order and tracks the delivery.",
+            "A team of AI agents does the work. A supervisor reads each message and passes it to the agent that knows that part of shopping."
+          ],
+          "features": [
+            {
+              "title": "Shop in one chat",
+              "text": "Search, cart, delivery check, checkout and tracking without leaving the conversation."
+            },
+            {
+              "title": "Speaks your language",
+              "text": "Works in English, Sinhala and Tamil, and also understands Singlish and Tanglish."
+            },
+            {
+              "title": "Remembers you",
+              "text": "Keeps your cart and conversation saved between visits."
+            },
+            {
+              "title": "Quick action buttons",
+              "text": "The chat shows buttons in your language, so you can tap instead of typing."
+            }
+          ],
+          "stepsTitle": "How it works",
+          "steps": [
+            "The supervisor agent works out what you want and picks the right agent.",
+            "The search agent browses categories, shows product details and adds items to the cart.",
+            "The checkout agent checks the delivery city and date, then creates the order.",
+            "The tracking agent looks up the order number and tells you its status."
+          ],
+          "stack": [
+            {
+              "name": "AI",
+              "tools": "LangGraph, LangChain, MCP, OpenAI"
+            },
+            {
+              "name": "Backend",
+              "tools": "Python, FastAPI, PostgreSQL, SQLite"
+            },
+            {
+              "name": "Frontend",
+              "tools": "Next.js, React, TypeScript, NextAuth.js"
+            }
+          ],
+          "links": [
+            {
+              "label": "Watch the demo",
+              "url": "https://drive.google.com/file/d/1BQSnxiufotrtzKIkE_Js2mjcZFP_QeQw/view?usp=sharing"
+            },
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/JayashanManodya/Kapuruka_Shopping_Agent"
+            }
+          ]
+        }
+      },
+      {
+        "order": 4,
+        "name": "TeaPlanter",
+        "field": "Deep learning and ML, in progress",
+        "headline": "Runs a tea estate and spots leaf disease from a photo",
+        "facts": [
+          {
+            "title": "YOLOv8",
+            "text": "Names the leaf disease"
+          },
+          {
+            "title": "XGBoost",
+            "text": "Forecasts prices"
+          }
+        ],
+        "tools": "YOLOv8, XGBoost, Spring Boot, React",
+        "picture": "assets/projects/tea.webp",
+        "cardColour": "#e4fbd6",
+        "glowColour": "#abe981",
+        "details": {
+          "about": [
+            "On many tea plantations in Sri Lanka, attendance, harvest logs and payroll are still kept on paper. TeaPlanter moves that work into one system for owners, clerks and workers.",
+            "It also uses AI to spot leaf disease from a photo and to forecast tea prices. The project is still in progress, and an assistant with several AI agents is planned next."
+          ],
+          "features": [
+            {
+              "title": "Leaf disease scanner",
+              "text": "Upload a photo of a leaf to see the likely disease or deficiency, how serious it is, and how to treat it."
+            },
+            {
+              "title": "Price forecast",
+              "text": "Predicts green-leaf prices from past and seasonal patterns, to help plan deliveries and cash flow."
+            },
+            {
+              "title": "QR attendance and harvest",
+              "text": "Workers are checked in, harvests recorded and payments verified with QR codes."
+            },
+            {
+              "title": "Payroll and money",
+              "text": "Salaries, finances and PDF reports in one place."
+            },
+            {
+              "title": "Stock and deliveries",
+              "text": "Inventory with low-stock alerts, plus delivery and factory management."
+            },
+            {
+              "title": "A view for each role",
+              "text": "Owners, clerks and workers each see what they need, with live dashboards and plot maps."
+            }
+          ],
+          "stack": [
+            {
+              "name": "AI",
+              "tools": "YOLOv8, XGBoost"
+            },
+            {
+              "name": "Backend",
+              "tools": "Java, Spring Boot, Spring Security, PostgreSQL"
+            },
+            {
+              "name": "Frontend",
+              "tools": "React, TypeScript, Vite, Tailwind CSS, Recharts, Clerk"
+            }
+          ],
+          "links": [
+            {
+              "label": "Open the website",
+              "url": "https://www.teaplanter.online/"
+            },
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/JayashanManodya/Tea-Planter"
+            }
+          ]
+        }
+      },
+      {
+        "order": 5,
+        "name": "FuelAlert",
+        "field": "Software engineering",
+        "headline": "A live map of which stations have fuel",
+        "facts": [
+          {
+            "title": "Live",
+            "text": "Updated by the community"
+          },
+          {
+            "title": "3 languages",
+            "text": "English, Sinhala and Tamil"
+          }
+        ],
+        "tools": "React, TypeScript, Express, PostgreSQL",
+        "picture": "assets/projects/fuel.webp",
+        "cardColour": "#fff3dc",
+        "glowColour": "#f7d283",
+        "details": {
+          "about": [
+            "FuelAlert shows which fuel stations in Sri Lanka have fuel and how long the queues are. Drivers share updates, so others can decide where to go before they leave home.",
+            "I built it with one other developer."
+          ],
+          "features": [
+            {
+              "title": "Live map",
+              "text": "Every station is on an interactive map, with its status in a small preview."
+            },
+            {
+              "title": "Queue updates",
+              "text": "People report queues and waiting times for petrol 92 and 95, auto diesel and super diesel."
+            },
+            {
+              "title": "Three languages",
+              "text": "The whole app, including its guide, is in English, Sinhala and Tamil."
+            },
+            {
+              "title": "Community reports",
+              "text": "Anyone can report a missing station or suggest a correction."
+            },
+            {
+              "title": "Admin panel",
+              "text": "Admins manage stations and approve or reject what people send in."
+            },
+            {
+              "title": "Made for phones",
+              "text": "Touch-friendly map, slide-up station previews and a dark mode."
+            }
+          ],
+          "stack": [
+            {
+              "name": "Frontend",
+              "tools": "React, TypeScript, Vite, Tailwind CSS, Leaflet"
+            },
+            {
+              "name": "Backend",
+              "tools": "Node.js, Express, PostgreSQL, Neon, Drizzle ORM"
+            },
+            {
+              "name": "Hosting",
+              "tools": "Vercel, Railway"
+            }
+          ],
+          "links": [
+            {
+              "label": "Open the website",
+              "url": "https://fuelalert.online/"
+            },
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/JayashanManodya/Fuel-Watch-LK"
+            }
+          ]
+        }
+      },
+      {
+        "order": 6,
+        "name": "Multi-agent RAG",
+        "field": "Generative AI",
+        "headline": "Answers questions from your PDFs",
+        "facts": [
+          {
+            "title": "Plans first",
+            "text": "Breaks a question into searches"
+          },
+          {
+            "title": "From the PDF",
+            "text": "Answers only from what it finds"
+          }
+        ],
+        "tools": "LangGraph, LangChain, Pinecone, FastAPI",
+        "picture": null,
+        "cardColour": "#dcf7ef",
+        "glowColour": "#8adfc5",
+        "chat": [
+          "What does chapter 3 cover?",
+          "Planning the searches",
+          "Matching passages found",
+          "Writing from the PDF only"
+        ],
+        "details": {
+          "about": [
+            "Upload a PDF and ask questions about it in plain language. Four AI agents work one after another, so the answer is planned, searched for, written and then checked.",
+            "The last agent compares every claim with the document and removes anything the PDF does not support."
+          ],
+          "features": [
+            {
+              "title": "Breaks questions down",
+              "text": "A hard question is split into smaller searches, so less is missed."
+            },
+            {
+              "title": "Searches at the same time",
+              "text": "All the smaller searches run in parallel."
+            },
+            {
+              "title": "Checks itself",
+              "text": "A separate agent looks for claims that are not in the document."
+            },
+            {
+              "title": "Says when it does not know",
+              "text": "If the document does not have enough information, the answer says so."
+            },
+            {
+              "title": "Nothing saved to disk",
+              "text": "PDFs are read in memory, so the system can run on serverless hosting."
+            }
+          ],
+          "stepsTitle": "How it works",
+          "steps": [
+            "The planning agent reads the question and writes the searches it needs.",
+            "The retrieval agent finds the best matching passages in Pinecone.",
+            "The summarization agent writes a draft using only those passages.",
+            "The verification agent checks the draft against the passages and corrects it."
+          ],
+          "stack": [
+            {
+              "name": "AI",
+              "tools": "LangGraph, LangChain, OpenAI, Pinecone"
+            },
+            {
+              "name": "Backend",
+              "tools": "Python, FastAPI, PyPDF"
+            }
+          ],
+          "links": [
+            {
+              "label": "Try it",
+              "url": "https://ikms-rag-agent-system.vercel.app/"
+            },
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/JayashanManodya/ikms-rag-agent-system"
+            }
+          ]
+        }
+      },
+      {
+        "order": 7,
+        "name": "Workio",
+        "field": "Generative AI, web and mobile",
+        "headline": "Find and book a home technician by chatting",
+        "facts": [
+          {
+            "title": "Worker matching",
+            "text": "Finds the right person for the job"
+          },
+          {
+            "title": "Web and mobile",
+            "text": "One system for both"
+          }
+        ],
+        "tools": "LangGraph, MCP, Flutter, ASP.NET Core. University team project.",
+        "picture": "assets/projects/workio.webp",
+        "cardColour": "#fde6f0",
+        "glowColour": "#f5a9cb",
+        "details": {
+          "about": [
+            "Workio connects people in Sri Lanka with local workers they can trust for repairs, maintenance and other jobs at home. You describe the job in chat, and the system helps you find and book the right person.",
+            "It is a university team project, with a website, a mobile app and its own AI service."
+          ],
+          "features": [
+            {
+              "title": "Worker matching",
+              "text": "Looks at the job, skills, experience, location and availability to suggest suitable workers."
+            },
+            {
+              "title": "Booking by chat",
+              "text": "Describe the problem and book a technician in the same conversation."
+            },
+            {
+              "title": "Useful cards in chat",
+              "text": "The assistant answers with cards you can use, not only text."
+            },
+            {
+              "title": "Community posts",
+              "text": "People can post what they need, with AI help to write it."
+            },
+            {
+              "title": "Live messages",
+              "text": "Customers and workers can message each other in real time."
+            },
+            {
+              "title": "Trust and safety",
+              "text": "Secure sign-in, Google sign-in, NIC checks, and ratings and reviews."
+            }
+          ],
+          "stepsTitle": "How it works",
+          "steps": [
+            "A supervisor agent reads the request and decides which specialist should handle it.",
+            "Specialist agents take care of matching, booking, community posts, and support and reviews.",
+            "The agents use MCP tools to read and update data in the main system.",
+            "The website and the mobile app show the same results."
+          ],
+          "stack": [
+            {
+              "name": "AI",
+              "tools": "LangGraph, LangChain, MCP, OpenAI API, FastAPI"
+            },
+            {
+              "name": "Backend",
+              "tools": "ASP.NET Core, Entity Framework Core, PostgreSQL, SignalR"
+            },
+            {
+              "name": "Apps",
+              "tools": "React, Flutter"
+            }
+          ],
+          "links": [
+            {
+              "label": "Watch the demo",
+              "url": "https://drive.google.com/file/d/1yEJ_E6lSqJ0sWj-1J2TR_fGJWel8Dg-j/view"
+            },
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/NadeeshaMalshan/Workio"
+            }
+          ]
+        }
+      },
+      {
+        "order": 8,
+        "name": "Ames Housing",
+        "field": "Machine learning",
+        "headline": "Predicts house prices and shows what drives them",
+        "facts": [
+          {
+            "title": "R² 0.907",
+            "text": "Best score, with XGBoost"
+          },
+          {
+            "title": "5 models",
+            "text": "Compared with 5-fold validation"
+          }
+        ],
+        "tools": "Scikit-learn, XGBoost, CatBoost, FastAPI. University team project.",
+        "picture": "assets/projects/ames.webp",
+        "cardColour": "#e6f1ff",
+        "glowColour": "#9cc6ff",
+        "details": {
+          "about": [
+            "This project predicts what a house will sell for and shows what drives the price. It uses the Ames Housing dataset, with 1,460 houses and 81 columns of information about each one.",
+            "It covers the full path from raw data to a web app where you enter the details of a house and get a price. It is a university team project."
+          ],
+          "features": [
+            {
+              "title": "Best score",
+              "text": "XGBoost reached R² 0.907."
+            },
+            {
+              "title": "CatBoost result",
+              "text": "R² 0.904, with an average error of about $16,500."
+            },
+            {
+              "title": "16 new features",
+              "text": "Made from the original data to help the models see useful patterns."
+            },
+            {
+              "title": "Fair testing",
+              "text": "The data was prepared without letting test data leak into training."
+            }
+          ],
+          "stepsTitle": "How it works",
+          "steps": [
+            "Explore the data: missing values, unusual values and how the columns relate.",
+            "Clean the data and create 16 new features.",
+            "Choose the most useful features with Pearson correlation and mutual information.",
+            "Train and tune Ridge, Random Forest, XGBoost, LightGBM and CatBoost with 5-fold validation.",
+            "Put the final model behind a FastAPI web app."
+          ],
+          "stack": [
+            {
+              "name": "Machine learning",
+              "tools": "Scikit-learn, XGBoost, CatBoost, LightGBM"
+            },
+            {
+              "name": "Data",
+              "tools": "Pandas, NumPy, Matplotlib, Seaborn"
+            },
+            {
+              "name": "Web app",
+              "tools": "Python, FastAPI"
+            }
+          ],
+          "links": [
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/VenuriDampahalage/ames-housing-price-prediction"
+            }
+          ]
+        }
+      },
+      {
+        "order": 9,
+        "name": "WeatherLK",
+        "field": "Machine learning",
+        "headline": "Weather forecasts for cities in Sri Lanka",
+        "facts": [
+          {
+            "title": "Since 2010",
+            "text": "Trained on past weather data"
+          },
+          {
+            "title": "Random Forest",
+            "text": "Temperature, rain and wind"
+          }
+        ],
+        "tools": "Random Forest, FastAPI, React, Google Colab",
+        "picture": "assets/projects/weather.webp",
+        "cardColour": "#eee9ff",
+        "glowColour": "#bcaaf6",
+        "details": {
+          "about": [
+            "WeatherLK forecasts the weather for 27 cities and towns in Sri Lanka. It uses its own trained model, so it does not need a live weather service.",
+            "You choose a city and a date, and the dashboard shows the forecast for that day and the days around it."
+          ],
+          "features": [
+            {
+              "title": "Three predictions",
+              "text": "Temperature, rainfall and wind speed."
+            },
+            {
+              "title": "Seven days at a time",
+              "text": "Shows three days before and three days after the date you choose."
+            },
+            {
+              "title": "City details",
+              "text": "Sunrise, sunset and height above sea level."
+            },
+            {
+              "title": "Easy to read",
+              "text": "Marks each day as cold, pleasant, warm or hot."
+            }
+          ],
+          "stepsTitle": "How it works",
+          "steps": [
+            "The model was trained in Google Colab on Sri Lankan weather data since 2010.",
+            "You pick a city and a date.",
+            "The model uses the city’s position, its height, the month and the day of the year.",
+            "FastAPI sends the prediction to the React dashboard."
+          ],
+          "stack": [
+            {
+              "name": "Machine learning",
+              "tools": "Scikit-learn, Random Forest, Pandas, NumPy"
+            },
+            {
+              "name": "Backend",
+              "tools": "Python, FastAPI"
+            },
+            {
+              "name": "Frontend",
+              "tools": "React, Vite"
+            }
+          ],
+          "links": [
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/JayashanManodya/WeatherLK"
+            }
+          ]
+        }
+      },
+      {
+        "order": 10,
+        "name": "PlateX",
+        "field": "Deep learning",
+        "headline": "Reads Sri Lankan number plates from a photo",
+        "facts": [
+          {
+            "title": "YOLOv12 + OCR",
+            "text": "Finds the plate, then reads the text"
+          },
+          {
+            "title": "3 details",
+            "text": "Province, vehicle category and fuel type"
+          }
+        ],
+        "tools": "YOLOv12, PaddleOCR, OpenCV, Flask",
+        "picture": "assets/projects/plate.webp",
+        "cardColour": "#e4fbd6",
+        "glowColour": "#abe981",
+        "details": {
+          "about": [
+            "PlateX finds the number plate in a photo of a vehicle and reads it. It is made for Sri Lankan plates, so it also understands what the letters and numbers mean."
+          ],
+          "features": [
+            {
+              "title": "Finds and reads",
+              "text": "Detects the plate in the photo, then turns it into text."
+            },
+            {
+              "title": "Fixes the format",
+              "text": "Cleans the text and checks it against the Sri Lankan plate format."
+            },
+            {
+              "title": "Explains the plate",
+              "text": "Gives the province, vehicle category and fuel type."
+            },
+            {
+              "title": "Saves results",
+              "text": "Exports the records to a CSV file."
+            }
+          ],
+          "stepsTitle": "How it works",
+          "steps": [
+            "You upload a photo on the web page.",
+            "YOLOv12 finds the plate.",
+            "PaddleOCR reads the characters.",
+            "The result is formatted, the vehicle details are worked out, and everything is shown on the page."
+          ],
+          "stack": [
+            {
+              "name": "Deep learning",
+              "tools": "YOLOv12, PaddleOCR, OpenCV"
+            },
+            {
+              "name": "Training",
+              "tools": "Roboflow License Plate dataset, Google Colab"
+            },
+            {
+              "name": "Web app",
+              "tools": "Python, Flask"
+            }
+          ],
+          "links": [
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/JayashanManodya/PlateX"
+            }
+          ]
+        }
+      },
+      {
+        "order": 11,
+        "name": "RailLink",
+        "field": "Software engineering",
+        "headline": "Train schedules, booking and e-tickets in one system",
+        "facts": [
+          {
+            "title": "Chatbot",
+            "text": "AI help for passengers"
+          },
+          {
+            "title": "n8n",
+            "text": "Sends e-tickets automatically"
+          }
+        ],
+        "tools": "Java, Spring Boot, MySQL, n8n",
+        "picture": "assets/projects/rail.webp",
+        "cardColour": "#fff3dc",
+        "glowColour": "#f7d283",
+        "details": {
+          "about": [
+            "RailLink is a web system for planning trains and booking seats. Passengers search for a train and book it, staff keep the schedule up to date, and admins manage the whole network.",
+            "A chatbot helps passengers, and e-tickets are sent automatically with n8n."
+          ],
+          "features": [
+            {
+              "title": "Seat booking",
+              "text": "Checks free seats in real time before it confirms a booking."
+            },
+            {
+              "title": "E-tickets",
+              "text": "Passengers can download a PDF ticket and see their past bookings."
+            },
+            {
+              "title": "Live schedule",
+              "text": "Changes to the schedule appear without reloading the page."
+            },
+            {
+              "title": "Three roles",
+              "text": "Passengers, staff and admins each have their own pages and access."
+            },
+            {
+              "title": "Admin tools",
+              "text": "Manage trains, stations, routes and schedules, and see booking trends."
+            },
+            {
+              "title": "Announcements",
+              "text": "Send news to staff and passengers from inside the system."
+            }
+          ],
+          "stack": [
+            {
+              "name": "Backend",
+              "tools": "Java, Spring Boot, Spring Security, Spring Data JPA"
+            },
+            {
+              "name": "Pages",
+              "tools": "Thymeleaf"
+            },
+            {
+              "name": "Data and automation",
+              "tools": "MySQL, n8n"
+            }
+          ],
+          "links": [
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/JayashanManodya/RailLink"
+            }
+          ]
+        }
+      }
+    ],
+    "shortList": [
+      {
+        "name": "BookLink",
+        "text": "Community book exchange app",
+        "tools": "React Native, Express",
+        "details": {
+          "about": [
+            "BookLink helps people swap books face to face. Book swaps are often spread across social posts and messages, so this app puts the listings, requests, meet-ups and reviews in one place."
+          ],
+          "features": [
+            {
+              "title": "Book listings",
+              "text": "List your books, and search and filter what others offer."
+            },
+            {
+              "title": "Exchange requests",
+              "text": "Send a request, agree a place and time, and confirm when the swap is done."
+            },
+            {
+              "title": "Chat",
+              "text": "Talk to the other person inside each request."
+            },
+            {
+              "title": "Wishlist",
+              "text": "Post a book you want, so others can help you find it."
+            },
+            {
+              "title": "Collection points",
+              "text": "Add and choose places to meet."
+            },
+            {
+              "title": "Reviews and reports",
+              "text": "Rate each other after a swap, and report a problem."
+            }
+          ],
+          "stack": [
+            {
+              "name": "App",
+              "tools": "React Native, Expo, TypeScript"
+            },
+            {
+              "name": "Backend",
+              "tools": "Node.js, Express, MongoDB"
+            },
+            {
+              "name": "Sign-in",
+              "tools": "Clerk"
+            }
+          ],
+          "links": [
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/JayashanManodya/BookLink"
+            }
+          ]
+        },
+        "cardColour": "#dcf7ef",
+        "glowColour": "#8adfc5",
+        "picture": null
+      },
+      {
+        "name": "InkSpire",
+        "text": "Online bookstore in Java",
+        "tools": "Jakarta EE",
+        "details": {
+          "about": [
+            "InkSpire is an online bookstore made with Java. Customers browse and buy books, and the shop owner manages everything from a dashboard.",
+            "It is a first-year university team project for the Object-Oriented Programming module, so all the data is stored in text files instead of a database."
+          ],
+          "features": [
+            {
+              "title": "Shopping",
+              "text": "Browse books, use a cart, place an order and follow it."
+            },
+            {
+              "title": "Accounts",
+              "text": "Secure sign-in for customers and admins."
+            },
+            {
+              "title": "Admin dashboard",
+              "text": "Manage the books, stock and orders."
+            },
+            {
+              "title": "Works on any screen",
+              "text": "The pages fit phones, tablets and computers."
+            }
+          ],
+          "stack": [
+            {
+              "name": "Backend",
+              "tools": "Java, Jakarta EE, Servlets, JSP"
+            },
+            {
+              "name": "Tools",
+              "tools": "Maven, Tomcat, Gson"
+            },
+            {
+              "name": "Frontend",
+              "tools": "HTML, CSS, JavaScript"
+            }
+          ],
+          "links": [
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/JayashanManodya/Inkspire_Bookstore"
+            }
+          ]
+        },
+        "cardColour": "#fde6f0",
+        "glowColour": "#f5a9cb",
+        "picture": "assets/projects/inkspire.webp"
+      },
+      {
+        "name": "Room comfort control",
+        "text": "Controls temperature and light with sensors",
+        "tools": "IoT, ESP8266",
+        "details": {
+          "about": [
+            "A small hardware system that keeps a room comfortable by itself. Sensors measure light, temperature and humidity, and the system moves the blinds and turns devices on or off.",
+            "It is a first-year university team project."
+          ],
+          "features": [
+            {
+              "title": "Automatic blinds",
+              "text": "Open or close depending on how bright it is."
+            },
+            {
+              "title": "Temperature",
+              "text": "Turns on cooling when the room gets too warm."
+            },
+            {
+              "title": "Humidity",
+              "text": "Uses a humidifier or an exhaust fan to keep the air balanced."
+            },
+            {
+              "title": "Phone control",
+              "text": "See the readings and control the blinds from anywhere with the Blynk app."
+            },
+            {
+              "title": "Status lights",
+              "text": "A green light means all is well. A red light means a sensor has a problem."
+            }
+          ],
+          "stack": [
+            {
+              "name": "Controller",
+              "tools": "ESP8266, C++"
+            },
+            {
+              "name": "Sensors",
+              "tools": "DHT11, BH1750"
+            },
+            {
+              "name": "App",
+              "tools": "Blynk"
+            }
+          ],
+          "links": [
+            {
+              "label": "Code on GitHub",
+              "url": "https://github.com/JayashanManodya/Automated-Room-Comfort-Control-System"
+            }
+          ]
+        },
+        "cardColour": "#e6f1ff",
+        "glowColour": "#9cc6ff",
+        "picture": "assets/projects/room.webp"
+      }
+    ],
+    "popupHeadings": {
+      "features": "What it does",
+      "stack": "Made with"
+    }
+  },
+  "experience": {
+    "heading": "Experience",
+    "items": [
+      {
+        "dates": "Dec 2026 to now",
+        "role": "AI Engineer Intern",
+        "company": "Axio 360 Ventures",
+        "companyColour": "#1557e6",
+        "cardColour": "#e6f0ff",
+        "glowColour": "#9cc6ff",
+        "shortText": "Working on the new AI layer of the company’s product, remotely.",
+        "hoverDetails": [
+          "Building the new AI layer of the company’s product",
+          "Working remotely with a team based in Sri Lanka"
+        ],
+        "hoverTags": [
+          "AI engineering",
+          "Remote"
+        ]
+      },
+      {
+        "dates": "Aug to Nov 2026",
+        "role": "AI and Automation Intern",
+        "company": "Cherry Global AI",
+        "companyColour": "#d01f4b",
+        "cardColour": "#ffe9ee",
+        "glowColour": "#ffb0c2",
+        "shortText": "Built AI apps with LLMs, RAG and automation, and measured accuracy, speed and token use.",
+        "hoverDetails": [
+          "Built AI apps with agentic workflows and automation",
+          "Connected LLMs, RAG, semantic search and external APIs",
+          "Developed, tested and deployed AI and MCP tools, locally and in the cloud",
+          "Tested accuracy, response time and token use, then improved them",
+          "Researched knowledge systems inspired by LLM Wiki"
+        ],
+        "hoverTags": [
+          "LLMs",
+          "RAG",
+          "MCP",
+          "Automation"
+        ]
+      },
+      {
+        "dates": "2024 to now",
+        "role": "BSc (Hons) IT, Artificial Intelligence",
+        "company": "SLIIT, Malabe",
+        "companyColour": "#c25700",
+        "cardColour": "#fff2dd",
+        "glowColour": "#f9cf8b",
+        "shortText": "Undergraduate degree.",
+        "hoverDetails": [
+          "Specialising in Artificial Intelligence",
+          "Programming, data structures and software engineering",
+          "Team projects in machine learning and full-stack development"
+        ],
+        "hoverTags": [
+          "Machine learning",
+          "Software engineering"
+        ]
+      },
+      {
+        "dates": "2025 to now",
+        "role": "Lead Creative Designer, part-time",
+        "company": "Glanz Digital",
+        "companyColour": "#6a3fd8",
+        "cardColour": "#f0eaff",
+        "glowColour": "#c3b1f8",
+        "shortText": "Earlier: PIXEL 104, 2017 to 2022.",
+        "hoverDetails": [
+          "Leads visual design, remotely",
+          "Earlier: founded and ran PIXEL 104, 2017 to 2022"
+        ],
+        "hoverTags": [
+          "Brand design"
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "heading": "What I work with",
+    "groups": [
+      {
+        "name": "Machine learning",
+        "tools": [
+          "Scikit-learn",
+          "XGBoost",
+          "CatBoost",
+          "LightGBM",
+          "Pandas",
+          "NumPy"
+        ],
+        "icon": "assets/icons/route.svg"
+      },
+      {
+        "name": "Deep learning",
+        "tools": [
+          "PyTorch",
+          "TensorFlow",
+          "YOLO",
+          "OpenCV",
+          "PaddleOCR"
+        ],
+        "icon": "assets/icons/brain.svg"
+      },
+      {
+        "name": "Generative AI",
+        "tools": [
+          "LangGraph",
+          "LangChain",
+          "MCP",
+          "OpenAI API",
+          "Pinecone"
+        ],
+        "icon": "assets/icons/message-square.svg"
+      },
+      {
+        "name": "Software",
+        "tools": [
+          "FastAPI",
+          "Spring Boot",
+          "Flask",
+          "React",
+          "Tailwind CSS"
+        ],
+        "icon": "assets/icons/server.svg"
+      },
+      {
+        "name": "Data and tools",
+        "tools": [
+          "PostgreSQL",
+          "MySQL",
+          "MongoDB",
+          "Docker",
+          "Git",
+          "n8n"
+        ],
+        "icon": "assets/icons/database.svg"
+      },
+      {
+        "name": "Languages",
+        "tools": [
+          "Python",
+          "Java",
+          "TypeScript",
+          "JavaScript",
+          "C++",
+          "SQL"
+        ],
+        "icon": "assets/icons/code.svg"
+      }
+    ]
+  },
+  "writing": [
+    {
+      "title": "Building KIKO: Rethinking Online Shopping with AI Conversations",
+      "url": "https://medium.com/@jayashanmanodya/building-kiko-rethinking-online-shopping-with-ai-conversations-2a54e6c6f7e5"
+    },
+    {
+      "title": "WikiMind: Building an AI Knowledge Platform Inspired by Wiki LLM",
+      "url": "https://medium.com/@jayashanmanodya/wikimind-building-an-ai-knowledge-platform-inspired-by-wiki-llm-cb58d3470f2a"
+    },
+    {
+      "title": "REST APIs",
+      "url": "https://medium.com/@jayashanmanodya/rest-apis-5965e5e1230a"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "AI Engineer Bootcamp",
+      "from": "STEM Link",
+      "year": "2026",
+      "url": "https://credsverse.com/credentials/5bfb6f55-c57c-48f9-ad89-e9ffa384e6b1"
+    },
+    {
+      "title": "AI/ML Engineer Stage 1",
+      "from": "SLIIT",
+      "year": "2025",
+      "url": "https://drive.google.com/file/d/1g-x9ne8bCMCBhegS9pWykP4KZiTWGSDZ/view?usp=sharing"
+    },
+    {
+      "title": "Programming in Python 1",
+      "from": "University of Moratuwa",
+      "year": "2025",
+      "url": "https://drive.google.com/file/d/13nM0wpkaVtN3hZSbMlvmKrv62qJW_SZJ/view?usp=sharing"
+    },
+    {
+      "title": "Web Development 1",
+      "from": "University of Moratuwa",
+      "year": "2025",
+      "url": "https://drive.google.com/file/d/14irbPMYuKXrJ3WnKt3GYj5yCkN86mku2/view?usp=sharing"
+    }
+  ],
+  "contact": {
+    "heading": "Have a problem AI could solve?",
+    "text": "Send a question, a project or just a hello.",
+    "email": "kpjayashan@gmail.com",
+    "links": {
+      "GitHub": "https://github.com/JayashanManodya",
+      "LinkedIn": "https://www.linkedin.com/in/jayashanmanodya/",
+      "Medium": "https://medium.com/@jayashanmanodya"
+    }
+  },
+  "footer": {
+    "left": "© 2027 Jayashan Manodya",
+    "right": "තෙරුවන් සරණයි"
+  }
+}
